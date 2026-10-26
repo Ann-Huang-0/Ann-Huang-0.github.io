@@ -6,7 +6,7 @@ subtitle: <a href='#'>PhD Candidate in Computational Neuroscience & AI, Harvard 
 
 profile:
   align: right
-  image: main_photo.jpg
+  image: profile_photo.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>annhuang@g.harvard.edu</p>
