@@ -24,6 +24,13 @@
         # - Cumulative GPA: 4.00 / 4.00
         # - Graduated with Dean’s Honours List & First Class Honours
 
+- title: Work Experience
+  type: time_table
+  contents:
+    - title: Research Fellow at Goodfire
+      institution: San Francisco, CA, USA
+      year: 2026.11 – Present
+
 - title: Research Experience
   type: time_table
   contents:
