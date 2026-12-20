@@ -304,6 +304,8 @@ enable_publication_badges:
 filtered_bibtex_keywords:
   [
     abbr,
+    display_year,
+    selected_order,
     abstract,
     additional_info,
     altmetric,

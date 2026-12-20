@@ -2,6 +2,9 @@
 layout: about
 title: about
 permalink: /
+scholar:
+  sort_by: selected_order
+  order: ascending
 subtitle: <a href='#'>PhD Candidate at Harvard University</a><br><a href='https://www.goodfire.com/' target='_blank' rel='noopener'>Research Fellow at Goodfire</a>
 
 profile:
